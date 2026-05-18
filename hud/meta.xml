@@ -1,0 +1,11 @@
+<meta>
+    <info author="MTA HUD System" type="script" version="1.0.0" name="Modern HUD" />
+    
+    <script src="server.lua" type="server" />
+    <script src="client.lua" type="client" />
+    
+    <file src="fonts/Tungsten-Bold.ttf" />
+    
+    <export function="getPlayerFuel" type="server" />
+    <export function="setPlayerFuel" type="server" />
+</meta>
